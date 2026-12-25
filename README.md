@@ -16,8 +16,8 @@ A lightweight command-line expense tracking application written in Python featur
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/your-username/expense-tracker.git](https://github.com/your-username/expense-tracker.git)
-   cd expense-tracker
+   git clone https://github.com/ahmed-m-alhendi/Personal-Expense-Tracker.git
+   cd Personal-Expense-Tracker
 2. Run the CLI app:
     ```bash
     python -m src.main
