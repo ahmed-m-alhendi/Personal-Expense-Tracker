@@ -9,16 +9,19 @@ A lightweight command-line expense tracking application written in Python featur
 - **JSON Persistence:** Automatically syncs changes to `expenses.json`.
 
 ## Requirements
-- Python 3.10+
-- `pytest` (for running tests)
+- Python 3.10+ (standard library only)
 
 ## How to Run
 
-1. **Clone the repository:**
+1. Clone the repository:
+
    ```bash
    git clone https://github.com/ahmed-m-alhendi/Personal-Expense-Tracker.git
    cd Personal-Expense-Tracker
+   ```
+
 2. Run the CLI app:
-    ```bash
-    python -m src.main
-3. 
+
+   ```bash
+   python main.py
+   ```
